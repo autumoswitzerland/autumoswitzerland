@@ -134,8 +134,8 @@
     <td style="padding: 0;">
       <div style="width: 300px; margin: auto; padding: 10px; background-color: #f9f9f9; text-align: center; vertical-align: top;">
         <br>
-        <img src="./images/products.webp" alt="autumo enterprise products" width="300"><br>
-        <strong>autumo enterprise products</strong> -All software solutions, including medical and legal applications, web frameworks, data integration platforms, and AI-powered chatbots.<br><br>
+        <img src="./images/collage.webp" alt="autumo enterprise products" width="300"><br>
+        <strong>autumo enterprise products</strong> - Software for security, intelligence, clinical and legal knowledge, enterprise integration and modern software craftsmanship.<br><br>
         <a href="https://products.autumo.ch">Products</a><br><br>
       </div>
     </td>
